@@ -2,7 +2,7 @@
 
 ### Template for protein information
 ```
-## Glycan Details
+## Protein Details
 
 **UniProtKB Accession**: [{UNIPROT_AC}]({LINK_OUT_URL})  
 **RefSeq ID**: {REFSEQ_ID}  
