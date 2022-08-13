@@ -33,3 +33,11 @@ More information for protein [{UNIPROT_AC}]({LINK_OUT_URL}) is available on GlyG
 **Glycosylation Summary**: 5 site(s) total, 55 N-linked annotation(s) at 4 site(s), 3 O-linked annotation(s) at 1 site(s)  
 
 More information for protein [P14210](https://www.glygen.org/protein/P14210) is available on GlyGen
+
+### Example 2 - minimum information
+**Protein Details**
+
+**UniProtKB Accession**: [P0DTC2](https://www.glygen.org/protein/P0DTC2)  
+**Glycosylation Summary**: No glycosylation reported
+
+More information for protein [P0DTC2](https://www.glygen.org/protein/P0DTC2) is available on GlyGen
