@@ -2,3 +2,4 @@ A software that generates files used for the CFDE content generation project. Th
 
 * [Glycan information](Glycan-information)
 * [Protein information](Protein-information)
+* [DRS information](DRS information)
